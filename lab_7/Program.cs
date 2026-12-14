@@ -142,6 +142,7 @@ namespace PhotoStudio
 
             values[count - 1] = 0;
             count--;
+            Console.WriteLine($"Залишилося записів: {count}");
             Console.WriteLine($"Запис #{index + 1} ({removedValue:F2} грн) успішно видалено.");
         }
         static void PrintPricesTable(double[] values, int count)
