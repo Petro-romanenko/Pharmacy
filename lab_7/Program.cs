@@ -84,11 +84,15 @@ namespace PhotoStudio
         }
 
         static void ShowAbout()
+    
         {
+            
             Console.WriteLine("=== Про програму ===");
             Console.WriteLine("Тема: 25. Фотостудія");
             Console.WriteLine("Сутність: Фотосесія (8 полів у паралельних масивах фіксованої довжини).");
             Console.WriteLine("Підсумкова величина: кількість замовлень у роботі та завершених.");
+            Console.WriteLine("Поля: номер, клієнт, код типу, дата, тривалість, фото, ціна, статус.");
+
         }
         static void AddSession(
             int[] ids, string[] clients, int[] typeCodes, DateTime[] dates,
