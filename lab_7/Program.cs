@@ -134,6 +134,7 @@ namespace PhotoStudio
             }
 
             double removedValue = values[index];
+            // Зсуваємо елементи масиву вліво, щоб закрити порожнє місце
             for (int i = index; i < count - 1; i++)
             {
                 values[i] = values[i + 1];
