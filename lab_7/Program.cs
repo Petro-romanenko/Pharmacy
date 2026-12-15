@@ -162,6 +162,8 @@ namespace PhotoStudio
             }
 
             int completed = 0;
+            // Підраховуємо кількість замовлень зі статусом «віддано» (true)
+
             for (int i = 0; i < count; i++)
             {
                 if (isDelivered[i])
